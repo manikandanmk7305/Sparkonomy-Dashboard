@@ -1,0 +1,10 @@
+@import "tailwindcss";
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+/* small helper */
+.container-mobile {
+  max-width: 420px; /* matches mobile artboard width */
+  margin: 0 auto;
+}
